@@ -1,7 +1,7 @@
 ## Backet Handler
 
 ```zenscript
-    val steel as HiiragiMaterial = <material:steel>
+val steel as HiiragiMaterial = <material:steel>
 ```
 
 ## HiiragiMaterial
@@ -75,7 +75,7 @@ ragi_materials.material.MaterialBuilder
 
 ## MaterialFactory
 
-**MUST BE LOADED IN `#loader ragi_materials`!**
+- **MUST BE LOADED IN `#loader ragi_materials`!**
 
 Import:
 ```
