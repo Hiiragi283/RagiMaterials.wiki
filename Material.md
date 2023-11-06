@@ -59,21 +59,23 @@ Import:
 ragi_materials.material.MaterialBuilder
 ```
 
-| ZenProperty           |         Default          | Description                                               |
-| :-------------------- | :----------------------: | :-------------------------------------------------------- |
-| string name           |            -             | Used for Ore Dictionary Name, MUST BE UNIQUE!             |
-| int index             |            -             | Used for metadata, MUST BE IN 1-32767 AND NOT DUPLICATED! |
-| int color             |         0xFFFFFF         | Determines the material color                             |
-| string formula        |            ""            | Determines the material formula                           |
-| bool hasBucket        |           true           | Determines whether to generate fluid bucket               |
-| bool hasFluid         |           true           | Determines whether to generate material fluid             |
-| bool hasFluidBlock    |          false           | Determines whether to generate fluid block                |
-| double molar          |           0.0            | Determines the molar mass of material                     |
-| int tempBoil          |            0             | Determines the boiling point of material                  |
-| int tempMelt          |            0             | Determines the melting point of material                  |
-| string translationKey | "hiiragi_material.$name" |                                                           |
+| ZenProperty           |         Default          | Description                                                   |
+| :-------------------- | :----------------------: | :------------------------------------------------------------ |
+| string name           |            -             | Used for Ore Dictionary Name, **MUST BE UNIQUE!**             |
+| int index             |            -             | Used for metadata, **MUST BE IN 1-32767 AND NOT DUPLICATED!** |
+| int color             |         0xFFFFFF         | Determines the material color                                 |
+| string formula        |            ""            | Determines the material formula                               |
+| bool hasBucket        |           true           | Determines whether to generate fluid bucket                   |
+| bool hasFluid         |           true           | Determines whether to generate material fluid                 |
+| bool hasFluidBlock    |          false           | Determines whether to generate fluid block                    |
+| double molar          |           0.0            | Determines the molar mass of material                         |
+| int tempBoil          |            0             | Determines the boiling point of material                      |
+| int tempMelt          |            0             | Determines the melting point of material                      |
+| string translationKey | "hiiragi_material.$name" |                                                               |
 
 ## MaterialFactory
+
+**MUST BE LOADED IN `#loader ragi_materials`!**
 
 Import:
 ```
